@@ -15,7 +15,7 @@
 ### `Connect with me:`
 
 <a href="mailto:hiuronpro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://facebook.com/NguyenTienHieu.Profile"><img src="https://img.shields.io/badge/Facebook-0077B5?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://facebook.com/hiuron"><img src="https://img.shields.io/badge/Facebook-0077B5?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 <a href="https://t.me/hiuron">
 <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
 </a>
